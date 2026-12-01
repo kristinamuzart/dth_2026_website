@@ -11,12 +11,13 @@ document.addEventListener("DOMContentLoaded", () => {
 
     async function loadArticle(pageName, updateHistory = true) {
 
-        // Only allow our three article pages
-        const allowedPages = [
-            "page_one",
-            "page_two",
-            "page_three"
-        ];
+        // Only allow our four article pages
+const allowedPages = [
+    "page_one",
+    "page_two",
+    "page_three",
+    "page_four"
+];
 
         if (!allowedPages.includes(pageName)) return;
 
@@ -94,9 +95,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
         const pageName = url.searchParams.get("page");
 
-        // Only intercept links to our articles
-        if (!["page_one", "page_two", "page_three"].includes(pageName)) {
-            return;
+       // Only intercept links to our articles
+if (!["page_one", "page_two", "page_three", "page_four"].includes(pageName)) {
+    return;
+}
         }
 
         // Preserve browser shortcuts such as Ctrl+click
